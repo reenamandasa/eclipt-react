@@ -1,0 +1,39 @@
+.banner-section {
+  position: relative;
+}
+
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #fff;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.banner-content p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+.banner-img{
+  width: 100%;
+  position: relative;
+}
+.banner-info{
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.banner-button{
+      text-decoration: none;
+    background: black;
+    color: white;
+    padding: 7px 16px;
+}
+.banner-two .banner-info{
+color: #fff;}

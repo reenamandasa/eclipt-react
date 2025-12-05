@@ -1,0 +1,15 @@
+.img-with-text{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: center;
+}
+.img-with-text .img-banner{
+width: 50%;
+}
+.img-with-text .img-with-text-info{
+    width: 50%;
+}
+.img-with-text .img-with-text-info{
+        padding-left: 42px;
+}

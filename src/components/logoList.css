@@ -1,0 +1,29 @@
+.logo-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  background: #ffffff;
+}
+
+.logo-box {
+  text-align: center;
+  flex: 1;
+}
+
+.icon-img {
+  width: 50px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.logo-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.logo-box p {
+  font-size: 14px;
+  color: #777;
+}
